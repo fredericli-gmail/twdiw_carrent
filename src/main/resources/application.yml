@@ -1,0 +1,45 @@
+# 伺服器設定
+server:
+  port: 8080
+  servlet:
+    context-path: /carrent
+
+# Spring 設定
+spring:
+  application:
+    name: car-rent
+  
+  # Thymeleaf 模板引擎設定
+  thymeleaf:
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+    encoding: UTF-8
+    mode: HTML
+  
+  # 開發工具設定
+  devtools:
+    restart:
+      enabled: true
+      additional-paths: src/main/java
+      exclude: static/**,public/**,templates/**
+    livereload:
+      enabled: true
+
+# 數位憑證皮夾驗證端服務設定
+vp:
+  service:
+    base-url: https://verifier-sandbox.wallet.gov.tw
+    access-token: ${VP_ACCESS_TOKEN}
+    vpref: ${VP_VREF:00000000_demo_drivinglicense_202504251418}
+
+# 日誌設定
+logging:
+  level:
+    com.carrent: DEBUG
+    org.springframework.web: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/car-rent.log

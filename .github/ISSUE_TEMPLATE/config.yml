@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Community Support
+    url: https://github.com/fredericli-gmail/twdiw_carrent/discussions
+    about: 請在討論區尋求幫助和分享想法
+  - name: 安全漏洞回報
+    url: https://github.com/fredericli-gmail/twdiw_carrent/security/advisories
+    about: 請在此回報安全漏洞 

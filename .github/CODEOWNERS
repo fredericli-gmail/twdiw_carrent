@@ -1,0 +1,34 @@
+# These owners will be the default owners for everything in
+# the repo. Unless a later match takes precedence,
+# @global-owner1 and @global-owner2 will be requested for
+# review when someone opens a pull request.
+
+*       @fredericli-gmail
+
+# Order is important; the last matching pattern takes precedence
+# over more general patterns.
+
+# Java source files
+*.java   @fredericli-gmail
+
+# Configuration files
+*.yml    @fredericli-gmail
+*.yaml   @fredericli-gmail
+*.properties @fredericli-gmail
+
+# Documentation
+*.md     @fredericli-gmail
+docs/    @fredericli-gmail
+
+# Frontend files
+*.html   @fredericli-gmail
+*.css    @fredericli-gmail
+*.js     @fredericli-gmail
+
+# Build and deployment
+pom.xml  @fredericli-gmail
+Dockerfile @fredericli-gmail
+docker-compose*.yml @fredericli-gmail
+
+# GitHub specific files
+.github/ @fredericli-gmail 
