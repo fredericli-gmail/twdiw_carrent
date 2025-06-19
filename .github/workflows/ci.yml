@@ -42,7 +42,7 @@ jobs:
       if: always()
     
     - name: Upload test results
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       if: always()
       with:
         name: test-results
@@ -67,7 +67,7 @@ jobs:
       run: mvn -B clean package
     
     - name: Upload JAR artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: carrent-system
         path: target/*.jar
@@ -89,7 +89,7 @@ jobs:
       run: mvn -B org.owasp:dependency-check-maven:check
     
     - name: Upload security report
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       if: always()
       with:
         name: security-report
@@ -118,7 +118,7 @@ jobs:
       run: mvn -B jacoco:report
     
     - name: Upload coverage report
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: coverage-report
         path: target/site/jacoco/
